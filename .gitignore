@@ -1,0 +1,42 @@
+.env
+workspace/
+__pycache__/
+venv/
+
+# Sample and generated media
+samples/
+sample/
+final_shorts/
+
+# Audio
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# Video
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wmv
+*.flv
+*.mpeg
+*.mpg
+*.3gp
+
+# Images
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+*.tif
+*.tiff
+*.heic
+*.heif

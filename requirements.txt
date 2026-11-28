@@ -1,0 +1,8 @@
+streamlit>=1.40
+yt-dlp
+google-genai
+python-dotenv
+numpy
+scipy
+faster-whisper   # only used for videos with no captions
+opencv-python-headless   # speaker auto-reframe (face detection)
