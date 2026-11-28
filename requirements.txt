@@ -4,5 +4,7 @@ google-genai
 python-dotenv
 numpy
 scipy
+pydantic
+imageio-ffmpeg
 faster-whisper   # only used for videos with no captions
 opencv-python-headless   # speaker auto-reframe (face detection)
